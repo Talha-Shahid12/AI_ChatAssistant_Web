@@ -1,0 +1,8 @@
+{
+  "name": "Stateful AI Assistant",
+  "description": "A responsive, session-based chat application with a fixed interaction flow including ID upload, camera capture, and audio recording.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
